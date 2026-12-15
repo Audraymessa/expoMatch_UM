@@ -1,0 +1,47 @@
+
+Perché proprio la nostra applicazione:
+nuovo come tipologia nel mercato, puoi avere più guadagno per via dell'affluenza e dell'organizzazione.
+cosa rappresenta: piattaforma b to b    artigiani <---> creatori eventi
+_ da la possibilità di controllare chi entra, chi esce e quindi le presenze.
+_ resoconto delle vendite
+
+Obbiettivo:
+Facilitare organizzazione eventi e il controllo delle presenze
+
+
+
+Ruoli Fondamentali:
+maker	->	artigiano
+host	->	creatore evento
+
+Ruoli Approfonditi:
+Host	->	amministratore, dovere di pubblicare evento e ha la possibilità di accettare e poi vedere chi è presente al suo evento.
+maker	->	venditore, colui che è artigiano e ha scelto di partecipare all'evento. deve segnalare la sua entrata e la sua uscita.
+
+
+
+Utenti Finali Applicazione:
+Competenze informatiche:	qualsiasi competenza
+familiarità col sito:		si presuppone la maggior parte lo conosca bene
+range di età:			14 - 50
+
+
+
+Registrazione:
+Login dei maker e degli host.
+il maker dovrà anche poi timbrare entrata e uscita dall'evento.
+
+
+Rendicontazione:
+ha l'obbiettivo di capire se un evento vale la pena parteciparvi per il maker o meno.
+
+
+
+RAGGIO AZIONE
+localizzare eventi
+
+
+DARE SUGGERIMENTI
+ampliare zona ampliare 
+
+POSIZIONE ENLELL EVENTO
